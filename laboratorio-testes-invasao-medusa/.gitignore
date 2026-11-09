@@ -1,0 +1,10 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos locais
+*.local
+
+# Logs e temporários
+*.log
+.tmp/
