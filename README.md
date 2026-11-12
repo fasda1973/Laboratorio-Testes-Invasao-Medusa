@@ -34,23 +34,23 @@ O laboratório foi estruturado em um ambiente virtualizado isolado, garantindo s
 │	│	├── force_brute_http_Medusa-output.txt
 │	│	├── force_brute_http_Hydra_output.txt
 │	│	├── enum4_alvo_output.txt
-│   │	├── spray_output.txt
+│	│	├── spray_output.txt
 │	│	├── smb_null.txt
 │	│	└── smb_msfadmin.txt
 │	│
-│   ├── topologia-rede Atacante.png
-│   ├── topologia-rede Alvo.png
-│   ├── ftp-medusa.png
-│   ├── comparativo-force-brute-http-medusa-hydra.png		
-│   └── login-autenticado.png				 
+│	├── topologia-rede Atacante.png
+│	├── topologia-rede Alvo.png
+│	├── ftp-medusa.png
+│	├── comparativo-force-brute-http-medusa-hydra.png		
+│	└── login-autenticado.png				 
 │
 ├── 📂 wordlists/           # Dicionários customizados utilizados nos ataques
-│   ├── usuarios_comuns.txt
-│   ├── usuarios_alvo.txt
-│   └── senhas_fracas.txt
+│	├── usuarios_comuns.txt
+│	├── usuarios_alvo.txt
+│	└── senhas_fracas.txt
 │
 ├── 📂 scripts/             # Scripts de automação dos comandos do desafio
-│   └── automacao_desafio.sh
+│	└── automacao_desafio.sh
 │
 └── README.md               # Documentação principal do projeto
 ```
