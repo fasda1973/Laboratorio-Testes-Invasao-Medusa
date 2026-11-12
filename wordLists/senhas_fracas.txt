@@ -1,0 +1,4 @@
+password
+ola123
+123456
+msfadmin
