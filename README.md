@@ -13,13 +13,14 @@ O laboratório foi estruturado em um ambiente virtualizado isolado, garantindo s
   * **Função:** Execução de varreduras, enumeração e ataques simulados.
 * **Máquina Alvo:** Metasploitable 2 (contendo serviços vulneráveis expostos e a aplicação DVWA)
   * **Função:** Alvo controlado para validação de vulnerabilidades.
-  
+
+```  
 +-----------------------------------+             +-----------------------------------+
 |            Kali Linux             |    Rede     |         Metasploitable 2          |
 |         (Máquina Atacante)        |  Host-Only  |          (Máquina Alvo)           |
 |  IP: 192.168.56.101 (Exemplo)     | <---------> |  IP: 192.168.56.102 (Exemplo)     |
 +-----------------------------------+             +-----------------------------------+
-
+```
 
 ## 📂 2. Estrutura do Repositório
 
