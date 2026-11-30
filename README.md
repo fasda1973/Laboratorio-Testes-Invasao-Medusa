@@ -1,5 +1,7 @@
 # Laboratório Prático: Auditoria de Segurança, Força Bruta e Mitigação com Kali Linux e Medusa
 
+> **Aviso de Uso Ético e Educacional:** Este projeto foi desenvolvido exclusivamente para fins educacionais, pesquisa e análise defensiva em um ambiente virtualizado isolado e controlado. A execução de códigos de monitoramento ou criptografia em sistemas sem autorização explícita é ilegal e antiética.
+
 Este repositório documenta um projeto prático desenvolvido no contexto de um **Bootcamp de Cibersegurança**. O objetivo principal é simular cenários controlados de testes de invasão (Pentest) focados em ataques de força bruta, *password spraying* e enumeração de serviços utilizando o **Kali Linux** e a ferramenta **Medusa**, além de propor contramedidas e estratégias de mitigação defensiva.
 
 
